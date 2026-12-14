@@ -1,0 +1,39 @@
+ejercicio: árbol de decisión de inversiones
+==========================================
+
+el programa ya funciona y recomienda en qué invertir, pero le faltan unas
+líneas de código y tiene una línea mal. tu trabajo es arreglar las dos cosas.
+no hay que crear clases ni métodos nuevos. todo está en el archivo
+src/ArbolDecision.java.
+
+tarea 1: lo que falta
+---------------------
+al método contarHojas() le faltan unas líneas y por eso siempre devuelve 0.
+en la pestaña "árbol" el programa dice que hay 0 hojas y 15 preguntas.
+
+agrega las líneas que faltan para que cuente las hojas (las inversiones finales).
+pista: falta el caso en que el nodo es una hoja. un nodo es hoja cuando
+nodo.hoja es true, y una hoja cuenta como 1.
+
+resultado esperado en la pestaña "árbol":
+    nodos: 15    preguntas: 7    hojas: 8    altura: 7
+
+tarea 2: lo que está mal
+------------------------
+el método proyectar() debería calcular el interés compuesto, pero da un valor
+más bajo del que debería.
+
+prueba con el botón "cargar ejemplo" (carlos: $5000 a 5 años) y luego "evaluar".
+la inversión debe ser "acciones de tecnología + 10% en bitcoin" (12% anual) y el
+valor final debe ser $8811,71. si te sale $8000,00, el error sigue ahí.
+(según la configuración del computador puede salir con punto: $8811.71)
+
+pista: con interés compuesto cada año se gana interés sobre lo ganado antes.
+la fórmula es:  monto final = monto * (1 + tasa / 100) ^ años
+en java, la potencia se calcula con Math.pow(base, exponente).
+
+cómo saber que terminaste
+-------------------------
+- la pestaña "árbol" muestra 8 hojas y 7 preguntas.
+- carlos llega a $8811,71.
+- no uses HashMap, LinkedHashMap ni TreeMap.
